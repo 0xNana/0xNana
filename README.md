@@ -1,8 +1,6 @@
 # elegant.eth
 
-CS. Independent builder and FOSS contributor.
-
-Defillama, Zama & Rise ecosystem contributor 
+CS. Independent builder and OSS contributor @ Defillama, Zama & Rise 
 
 Previously: community, product and ecosystem contributor at Composable
 and Picasso Network — grew community from 0 to 100k+ members.
