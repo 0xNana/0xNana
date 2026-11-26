@@ -2,14 +2,10 @@
 
 CS. Independent builder and FOSS contributor.
 
-Shipping:
-- vecta.trade — mobile-first perps terminal for the Global South
-- vectapay —  on-ramp corridor for the Global South
-
 Defillama, Zama & Rise ecosystem contributor 
 
-Previously: community, product and QA contributor at Composable
-and Picasso Network — grew community from 0 to 50k+ members.
+Previously: community, product and ecosystem contributor at Composable
+and Picasso Network — grew community from 0 to 100k+ members.
 
 
 ## Stack
